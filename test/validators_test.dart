@@ -1,9 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lab03_register/validators.dart';
 
-// Unit tests for lib/validators.dart: one test per acceptance-criteria rule.
-// Each group is skipped until you finish its step: delete the `skip:` part of
-// a group when the TODO it names is done, then run `flutter test`.
 void main() {
   group('validateName and validateStudentId (Step 1)', () {
     test('AC1: empty or spaces only is Required', () {
@@ -30,7 +27,7 @@ void main() {
       expect(validateStudentId('6612345'), isNull);
       expect(validateStudentId('6612345678'), isNull);
     });
-  }, skip: 'TODO(Step 1): remove this skip when validateName and validateStudentId are written');
+  });
 
   group('validateEmail and validateYear (Step 2)', () {
     test('AC4: e-mail needs text@text.text', () {
@@ -53,5 +50,5 @@ void main() {
       expect(validateYear('1'), isNull);
       expect(validateYear(' 8 '), isNull);
     });
-  }, skip: 'TODO(Step 2): remove this skip when validateEmail and validateYear are written');
+  });
 }
